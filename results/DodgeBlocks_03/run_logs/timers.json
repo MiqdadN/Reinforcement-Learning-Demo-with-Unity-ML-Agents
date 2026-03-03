@@ -1,0 +1,47 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1772167050",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\Miqdad\\miniconda3\\envs\\mlagents\\Scripts\\mlagents-learn dodgeblocks.yaml --run-id=DodgeBlocks_03",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1772167055"
+    },
+    "total": 5.571577200025786,
+    "count": 1,
+    "self": 0.01852439995855093,
+    "children": {
+        "run_training.setup": {
+            "total": 0.1048768000327982,
+            "count": 1,
+            "self": 0.1048768000327982
+        },
+        "TrainerController.start_learning": {
+            "total": 5.448176000034437,
+            "count": 1,
+            "self": 0.0007298000273294747,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 5.447423100005835,
+                    "count": 1,
+                    "self": 5.447423100005835
+                },
+                "trainer_threads": {
+                    "total": 2.00001522898674e-06,
+                    "count": 1,
+                    "self": 2.00001522898674e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 2.1099986042827368e-05,
+                    "count": 1,
+                    "self": 2.1099986042827368e-05
+                }
+            }
+        }
+    }
+}

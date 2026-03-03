@@ -1,0 +1,29 @@
+{
+    "DodgeBlocks": {
+        "checkpoints": [
+            {
+                "steps": 10767,
+                "file_path": "results\\DodgeBlocks_06\\DodgeBlocks\\DodgeBlocks-10767.onnx",
+                "reward": 1.119999933242798,
+                "creation_time": 1772403483.4108062,
+                "auxillary_file_paths": [
+                    "results\\DodgeBlocks_06\\DodgeBlocks\\DodgeBlocks-10767.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 10767,
+            "file_path": "results\\DodgeBlocks_06\\DodgeBlocks.onnx",
+            "reward": 1.119999933242798,
+            "creation_time": 1772403483.4108062,
+            "auxillary_file_paths": [
+                "results\\DodgeBlocks_06\\DodgeBlocks\\DodgeBlocks-10767.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
